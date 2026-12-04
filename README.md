@@ -14,7 +14,7 @@
 
 ## About Me
 
-I'm an Umbraco developer with 6+ years in .NET, focused on building, migrating, and maintaining CMS solutions for organisations in regulated and technical sectors. I contribute to the Umbraco open-source ecosystem through packages, core PRs, and community participation.
+I'm an Umbraco developer with 7+ years in .NET, focused on building, migrating, and maintaining CMS solutions for organisations in regulated and technical sectors. I contribute to the Umbraco open-source ecosystem through packages, core PRs, and community participation.
 
 - 🔧 Currently focused on **Umbraco** projects — migrations, custom backoffice builds, and integrations
 - 📦 Author of [uMediaOps](https://github.com/ShekharTarare/uMediaOps) and [uPreviewShare](https://github.com/ShekharTarare/uPreviewShare)
