@@ -60,10 +60,10 @@ I'm an Umbraco developer with 7+ years in .NET, focused on building, migrating, 
 ### ✍️ Latest Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
+- [Restore a SQL Server .bak on macOS for Umbraco &lpar;Docker + VS Code&rpar;](https://medium.com/@shekhartarare/restore-a-sql-server-bak-on-macos-for-umbraco-docker-vs-code-1ee9aad3e9c6?source=rss-1ce282e5986c------2)
 - [A Simple Guide to Destructuring in JavaScript: Learn with Easy Examples](https://medium.com/@shekhartarare/a-simple-guide-to-destructuring-in-javascript-learn-with-easy-examples-06df48a7bc61?source=rss-1ce282e5986c------2)
 - [Understanding the Spread Operator in JavaScript: A Simple Guide for Beginners](https://medium.com/@shekhartarare/understanding-the-spread-operator-in-javascript-a-simple-guide-for-beginners-3680c56b4de5?source=rss-1ce282e5986c------2)
 - [Integrating Stripe Checkout in an ASP.NET Core 8 Application: A Step-by-Step Guide](https://medium.com/@shekhartarare/integrating-stripe-checkout-in-an-asp-net-core-8-application-a-step-by-step-guide-a51b05bb4f98?source=rss-1ce282e5986c------2)
-- [Creating an Umbraco Backoffice Accessor for Conditional Page Rendering](https://medium.com/@shekhartarare/creating-an-umbraco-backoffice-accessor-for-conditional-page-rendering-365206c7cbaa?source=rss-1ce282e5986c------2)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ More articles on [shekhartarare.dev](https://shekhartarare.dev) and [shekhartarare.com](https://shekhartarare.com)
